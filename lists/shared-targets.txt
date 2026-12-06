@@ -397,3 +397,8 @@ canva.com
 10.93.0.0/16
 nc.greenms.ae
 greenms.ae
+
+#playstation
+104.142.128.0/18
+104.142.192.0/19
+104.142.248.0/21
