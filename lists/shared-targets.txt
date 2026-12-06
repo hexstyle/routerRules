@@ -402,3 +402,11 @@ greenms.ae
 104.142.128.0/18
 104.142.192.0/19
 104.142.248.0/21
+80.239.128.0/18
+playstation.com
+playstation.net
+web.np.playstation.com
+nsx-e1.np.playstation.com
+e1-web.np.playstation.com
+gs2.ww.prod.dl.playstation.net
+psn-rsc.prod.dl.playstation.net
