@@ -4,6 +4,7 @@
 # Amazon
 aws.amazon.com
 amazon.com
+tavily.com
 
 #external subnets
 23.98.142.160/28
