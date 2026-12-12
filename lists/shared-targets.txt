@@ -1,6 +1,10 @@
 #vps dubai
 38.180.11.240
 
+# Amazon
+aws.amazon.com
+amazon.com
+
 #external subnets
 23.98.142.160/28
 40.84.220.192/28
